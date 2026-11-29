@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/blog/how-depreciation-reports-treat-fireplaces-and-chimneys",
+      "destination": "/blog/how-depreciation-reports-treat-fireplaces-and-chimneys/index.html"
+    },
+    {
+      "source": "/blog/how-depreciation-reports-treat-fireplaces-and-chimneys/",
+      "destination": "/blog/how-depreciation-reports-treat-fireplaces-and-chimneys/index.html"
+    },
+    {
       "source": "/blog/strata-fireplace-upgrade-approvals",
       "destination": "/blog/strata-fireplace-upgrade-approvals/index.html"
     },

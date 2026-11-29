@@ -67,3 +67,7 @@ fs.writeFileSync(path.join(dist,"sitemap.xml"),fs.readFileSync(path.join(dist,"s
 
 // Preserve the November27 imported guide in canonical discovery.
 fs.writeFileSync(path.join(dist,"sitemap.xml"),fs.readFileSync(path.join(dist,"sitemap.xml"),"utf8").replace("</urlset>",()=>"<url><loc>https://www.stratapropertyservices.com/blog/strata-fireplace-upgrade-approvals</loc><lastmod>2026-11-27</lastmod></url></urlset>"));
+
+const chimneyGuidePath = path.join(dist, "sitemap.xml");
+const chimneyGuideEntry = "<url><loc>https://www.stratapropertyservices.com/blog/how-depreciation-reports-treat-fireplaces-and-chimneys</loc><lastmod>2026-11-29</lastmod></url>";
+fs.writeFileSync(chimneyGuidePath, fs.readFileSync(chimneyGuidePath, "utf8").replace("</urlset>", chimneyGuideEntry + "</urlset>"));
