@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/blog/strata-insurance-fireplace-claims-bc-councils",
+      "destination": "/blog/strata-insurance-fireplace-claims-bc-councils/index.html"
+    },
+    {
+      "source": "/blog/strata-insurance-fireplace-claims-bc-councils/",
+      "destination": "/blog/strata-insurance-fireplace-claims-bc-councils/index.html"
+    },
+    {
       "source": "/blog/how-depreciation-reports-treat-fireplaces-and-chimneys",
       "destination": "/blog/how-depreciation-reports-treat-fireplaces-and-chimneys/index.html"
     },

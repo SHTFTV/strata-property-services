@@ -70,4 +70,4 @@ fs.writeFileSync(path.join(dist,"sitemap.xml"),fs.readFileSync(path.join(dist,"s
 
 const chimneyGuidePath = path.join(dist, "sitemap.xml");
 const chimneyGuideEntry = "<url><loc>https://www.stratapropertyservices.com/blog/how-depreciation-reports-treat-fireplaces-and-chimneys</loc><lastmod>2026-11-29</lastmod></url>";
-fs.writeFileSync(chimneyGuidePath, fs.readFileSync(chimneyGuidePath, "utf8").replace("</urlset>", chimneyGuideEntry + "</urlset>"));
+fs.writeFileSync(chimneyGuidePath, fs.readFileSync(chimneyGuidePath, "utf8").replace("</urlset>", chimneyGuideEntry + "<url><loc>https://www.stratapropertyservices.com/blog/strata-insurance-fireplace-claims-bc-councils</loc><lastmod>2026-11-30</lastmod></url></urlset>"));
