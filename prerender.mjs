@@ -71,3 +71,9 @@ fs.writeFileSync(path.join(dist,"sitemap.xml"),fs.readFileSync(path.join(dist,"s
 const chimneyGuidePath = path.join(dist, "sitemap.xml");
 const chimneyGuideEntry = "<url><loc>https://www.stratapropertyservices.com/blog/how-depreciation-reports-treat-fireplaces-and-chimneys</loc><lastmod>2026-11-29</lastmod></url>";
 fs.writeFileSync(chimneyGuidePath, fs.readFileSync(chimneyGuidePath, "utf8").replace("</urlset>", chimneyGuideEntry + "<url><loc>https://www.stratapropertyservices.com/blog/strata-insurance-fireplace-claims-bc-councils</loc><lastmod>2026-11-30</lastmod></url></urlset>"));
+
+
+// Owner-requested Burnaby winter-records extra; preserve exact first publication.
+const burnabyWinterSitemap=path.join(dist,"sitemap.xml");
+const burnabyWinterEntry="<url><loc>https://www.stratapropertyservices.com/blog/burnaby-strata-winter-service-records-flir-insurance</loc><lastmod>2026-12-01T01:59:14.710733+00:00</lastmod></url>";
+if(!fs.readFileSync(burnabyWinterSitemap,"utf8").includes("<loc>https://www.stratapropertyservices.com/blog/burnaby-strata-winter-service-records-flir-insurance</loc>"))fs.writeFileSync(burnabyWinterSitemap,fs.readFileSync(burnabyWinterSitemap,"utf8").replace("</urlset>",burnabyWinterEntry+"</urlset>"));
