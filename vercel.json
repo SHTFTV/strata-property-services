@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/blog/communicate-fireplace-rules-tenants-strata",
+      "destination": "/blog/communicate-fireplace-rules-tenants-strata/index.html"
+    },
+    {
+      "source": "/blog/communicate-fireplace-rules-tenants-strata/",
+      "destination": "/blog/communicate-fireplace-rules-tenants-strata/index.html"
+    },
+    {
       "source": "/blog/burnaby-strata-winter-service-records-flir-insurance",
       "destination": "/blog/burnaby-strata-winter-service-records-flir-insurance/index.html"
     },

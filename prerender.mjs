@@ -77,3 +77,6 @@ fs.writeFileSync(chimneyGuidePath, fs.readFileSync(chimneyGuidePath, "utf8").rep
 const burnabyWinterSitemap=path.join(dist,"sitemap.xml");
 const burnabyWinterEntry="<url><loc>https://www.stratapropertyservices.com/blog/burnaby-strata-winter-service-records-flir-insurance</loc><lastmod>2026-12-01T01:59:14.710733+00:00</lastmod></url>";
 if(!fs.readFileSync(burnabyWinterSitemap,"utf8").includes("<loc>https://www.stratapropertyservices.com/blog/burnaby-strata-winter-service-records-flir-insurance</loc>"))fs.writeFileSync(burnabyWinterSitemap,fs.readFileSync(burnabyWinterSitemap,"utf8").replace("</urlset>",burnabyWinterEntry+"</urlset>"));
+
+// Preserve owner-reviewed static guide in generated sitemap.
+{const target=path.join(dist,"sitemap.xml");let value=fs.readFileSync(target,"utf8");if(!value.includes("https://www.stratapropertyservices.com/blog/communicate-fireplace-rules-tenants-strata"))fs.writeFileSync(target,value.replace("</urlset>","<url><loc>https://www.stratapropertyservices.com/blog/communicate-fireplace-rules-tenants-strata</loc><lastmod>2026-12-01</lastmod></url>\n</urlset>"));}
