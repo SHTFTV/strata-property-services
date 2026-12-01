@@ -1,0 +1,32 @@
+{
+  "site": "stratapropertyservices.com",
+  "canonical": "https://www.stratapropertyservices.com/blog/burnaby-strata-winter-service-records-flir-insurance",
+  "publishedAt": "2026-12-01T01:59:14.710733+00:00",
+  "bodyWordCount": 2029,
+  "faqCount": 6,
+  "mode": "Owner-requested extra manual static article; existing daily/DB/publisher ownership unchanged",
+  "photo": {
+    "sourcePage": "https://www.flickr.com/photos/massivekontent/35768732431/",
+    "sourceURL": "https://live.staticflickr.com/4208/35768732431_344d7a1f90_o.jpg",
+    "author": "Jason Thibault / Massive Kontent",
+    "licence": "https://creativecommons.org/licenses/by/2.0/",
+    "native": [
+      2048,
+      1316
+    ],
+    "crop": [
+      2048,
+      1152
+    ],
+    "output": [
+      1600,
+      900
+    ],
+    "sourceSHA256": "eab5f16f0b5df11c3432ee482e8e4869a3f6e5b374459f176bbf941fd993282e",
+    "outputSHA256": "f51cc19a8af958485a4b474844c068bfbb0947c804b36b85512495b678a52274",
+    "nativeWordmarkCap": 66.2314453125,
+    "credit": "Night Fog, Burnaby, beneath Lougheed Town Centre. Jason Thibault / Massive Kontent, CC BY 2.0. Historical wet-pavement photograph, not snow, a client property, a thermal image or a pilot result. Cropped and publication watermark added."
+  },
+  "sourceExpectedHead": "8da9b707e2c60b3da6a40b3563d1e4bbb65e270e",
+  "browserQA": "pending root production desktop/phone"
+}

@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/blog/burnaby-strata-winter-service-records-flir-insurance",
+      "destination": "/blog/burnaby-strata-winter-service-records-flir-insurance/index.html"
+    },
+    {
+      "source": "/blog/burnaby-strata-winter-service-records-flir-insurance/",
+      "destination": "/blog/burnaby-strata-winter-service-records-flir-insurance/index.html"
+    },
+    {
       "source": "/blog/strata-insurance-fireplace-claims-bc-councils",
       "destination": "/blog/strata-insurance-fireplace-claims-bc-councils/index.html"
     },
