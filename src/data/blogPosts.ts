@@ -21,12 +21,114 @@ export interface BlogPost {
   searchPhrases?: string[];
   inlineVisuals?: { afterParagraph: number; src: string; alt: string; caption: string }[];
   gallery?: { src: string; alt: string; caption: string }[];
+  primaryGuide?: { label: string; href: string };
   relatedProjectLinks?: { label: string; href: string }[];
 }
 
 import { snowCostPosts2026 } from "./snowCostPosts2026";
 
 export const blogPosts: BlogPost[] = [
+{
+  "slug": "vancouver-strata-heat-pump-water-heater-review",
+  "title": "Vancouver Strata Guide to Heat Pump Water Heater Requests",
+  "excerpt": "Review a Vancouver heat pump water heater request at the right level, from a single suite approval to a shared hot water project.",
+  "category": "Heating & Hot Water",
+  "tradeSlugs": [
+    "plumbing",
+    "hvac"
+  ],
+  "citySlugs": [
+    "vancouver"
+  ],
+  "date": "2026-12-03",
+  "readTime": "10 min read",
+  "metaDescription": "A Vancouver strata council guide to reviewing an in-suite heat pump water heater request or a shared hot water project, from intake to closeout.",
+  "image": "images/editorial/vancouver-strata-heat-pump-water-heater-review.jpg",
+  "imageAlt": "Strata council members review a floor plan and a heat pump water heater proposal around a table",
+  "imageCaption": "AI-generated editorial illustration of a strata council reviewing a water heater proposal.",
+  "primaryGuide": {
+    "label": "Vancouver condo heat pump water heater application guide",
+    "href": "https://hotwatertankinstallation.ca/blog/vancouver-condo-heat-pump-water-heater-strata-application"
+  },
+  "content": [
+    "Short answer. Start with the service boundary. Establish who uses the existing hot water system, which parts of the installation affect the building and who has authority to approve that scope. For an in-suite request, put the exact contractor proposal and the council’s written decision in the same file. For a shared plant, commission enough assessment to understand how the building will keep receiving hot water, how the work will be funded and which decisions belong at an owners’ meeting.",
+    "An owner with a failing tank may need an answer before the next regular meeting. A manager replacing a central heater may have several months to plan and a building full of residents relying on the same system. Both projects benefit from a clear first response. Tell the applicant who will review the request, what evidence is still needed and when the next decision can reasonably be made. Give owners the Vancouver condo heat-pump water heater application guide from HotWaterTankInstallation.ca when asking them to prepare the work description and supporting documents.",
+    "## What is the council actually being asked to approve?",
+    "Put a one-sentence scope at the top of the meeting package. A useful summary might read, “Owner requests replacement of the tank serving strata lot 32, in the current utility closet, with a proposed new circuit and condensate connection.” Add a short list of uncertainties. In this example, the circuit’s route and the drain it would join are still under review. That makes it possible for the council to authorize access for an assessment while reserving the installation decision for a later date.",
+    "An apparently similar request could involve an owner who wants to install an individual tank and disconnect from the building’s domestic hot water supply. That proposal can affect shared distribution, other residents and the way the building operates or allocates costs. Ask the building’s mechanical professional to identify affected components before the scope is sent to council. The first decision may be whether to commission an assessment of the shared system.",
+    "On receipt, record the requester, unit or plant location, equipment served, current supply condition and proposed timing. Flag any loss of hot water or water leakage for the building’s existing emergency or maintenance procedure. Keep the restoration work order and the proposed permanent alteration in distinct records. An urgent repair can move quickly while the building still documents the permanent equipment choice and the authority that covers it.",
+    "## Where is the boundary between the lot and the building?",
+    "Bring the registered strata plan, filed bylaws and recent service records into the same discussion. The equipment room or closet gives the reviewer a physical location. The plan, bylaws and facts about the system help the strata establish responsibilities. An electrician may be able to identify an upstream feeder serving multiple lots. A plumber may find the convenient drain connects to a shared stack. Ask for the proposed work to be traced to the point where it meets building equipment, including any opening, common access route or temporary shutdown needed to carry it out.",
+    "Build a short list of affected items for the decision record. For a typical suite request, it could include the tank, its water connections, the proposed drain route, the electrical branch circuit and the electrical equipment upstream of it. Beside each item, record the proposed action, the responsible party as confirmed by the strata, and the document used to reach that conclusion. List missing information with the person assigned to confirm it. Ask a qualified adviser for help where the documents and observed installation leave a material question about ownership or responsibility.",
+    "Review the filed bylaws before applying the default wording. The Standard Bylaws apply to the extent the corporation has not filed different bylaws. Standard Bylaw 5 addresses prior written approval for alterations involving specified parts of a lot, while Standard Bylaw 6 addresses alterations to common property, including limited common property, and common assets. Section 71 may require a three-quarter resolution at an annual or special general meeting for a significant change in use or appearance of common property, subject to the law and its exceptions. Have the manager confirm the decision route before drafting the motion.",
+    "## What does a complete package let the council decide?",
+    "Ask for a single dated proposal with the model, location, installation requirements and scope that the contractor priced. Match each of those items to the plan and ask the contractor to flag any assumptions. For example, the mechanical section of a quote might assume the installer can connect to the laundry drain. The attachment should identify the actual connection, any alterations it requires and who will check its suitability. A photo of the laundry area makes the route easier to locate during a site visit.",
+    "The manager can then frame the meeting around decisions such as approval to inspect the common electrical room, approval of a defined installation under the applicable bylaw, or referral of a possible common system alteration for further review. Add the proposed approval, relevant clause and any conditions to the agenda packet. A file described as complete for preliminary assessment can still have open items before installation. Give each decision a clear limit so the contractor, owner and council share the same understanding of what has been approved.",
+    "Compare the written scope with the final contractor quote before releasing the work. If a substituted model needs different clearances or accessories, or the preferred route now crosses a common assembly, tell the manager before the change is made. Keep the approved revision and any later approval together. This gives a future council a record of the equipment and routes that were actually accepted for that unit.",
+    "## Which building impacts should reviewers investigate first?",
+    "Start with changes that affect other lots or make the proposal harder to reverse. A new electrical load may warrant checking the suite’s panel and any shared equipment it relies on. Ask the electrician to identify the capacity assessed, the expected load and the assumptions behind it. Where the strata has an electrical planning report, give the relevant information to the professional reviewing the proposal. If several owners ask for similar work over time, cumulative capacity deserves a building-level check. Record the evidence used for each decision and carry it forward to the next application.",
+    "Ask the mechanical contractor to explain the path for condensate, the manufacturer’s air requirements and where the unit would discharge cooler air. A closet beside a bedroom or a door opening into shared interior space can bring questions about sound, vibration and airflow. Document the proposed measures for that exact location and identify evidence needed where the effect on adjoining space is uncertain. Have the contractor show the route for bringing equipment in, and demonstrate that the unit can be reached for service and eventually removed. Include any special access or lifting assumptions in the contractor scope.",
+    "Have the appropriate trades confirm permit and inspection requirements for the actual work. The City’s general guidance treats replacement of an existing electric hot water tank as an example of work that can proceed without a permit, while renovations moving existing services can require permits. A proposed heat pump installation may include a new circuit, drainage or other work that calls for a separate assessment. Record who checked with the City, the scope supplied for that check and any inspection the contractor must arrange.",
+    "## How can a council handle two requests that look similar?",
+    "Suppose two owners seek permission for the same model in units one floor apart. The first contractor identifies a suitable route for condensate inside the suite. The second proposes to use a line in a shared service chase. Ask the strata’s adviser what access and review the second route requires, and record those requirements in the file for that suite. The earlier decision can provide a useful list of questions about the model and service access. The second proposal still needs evidence for its own connections and conditions.",
+    "When sending a request back for more information, be specific enough that the contractor can respond in one visit. Say which connection needs to be identified, what description or marked drawing would resolve the question, and whether the strata needs its own professional to inspect the area. Give the owner a contact for building access and the next review date. If the application is ready for only part of the requested work, put that limited approval in writing and make it clear which scope awaits a separate decision. That helps both owners understand the process and gives the manager a defensible record if another application arrives next month.",
+    "At the next annual planning session, look for questions that recur. If several proposals rely on the same shared feeder or an uncertain condensate connection, ask for a building-wide assessment of that issue. The result can inform future applications and identify whether the strata should seek a standard installation approach for comparable units. Retain enough detail about the assumptions to recognise when a proposal falls outside the arrangement assessed.",
+    "## What changes when the strata is replacing a shared plant?",
+    "Start with continuity of service. Ask the building’s mechanical professional to identify the lots and common areas served, the expected peak demand and the effect of taking one part of the plant offline. A quote for a replacement appliance might leave distribution, recirculation, controls and temporary hot water outside the quoted scope. Bring each item into the same planning document and give the person preparing the budget a clear statement of what remains to be assessed. Mark any work that blocks ordering, such as confirmation of equipment delivery access or a supply upgrade.",
+    "Use a staged work plan when the hot water outage would affect more than one stack. Identify the expected period out of service, which residents will receive notice and who will make the decision if work runs into the next day. Ask for a method of verifying that hot water has returned where the original problem was worst, including remote units if applicable. Where services are combined or controls interact with another building system, put that relationship in the scope so the mechanical contractor can assess it against the proposed design.",
+    "Check the building’s depreciation report and planned maintenance before committing to a schedule. A plant reaching end of service life may coincide with planned electrical or mechanical work. Ask the consultant whether coordinating scopes will remove the need to reopen building assemblies or create unacceptable delay. Record the preferred option, expected future maintenance and budget assumptions before seeking the applicable spending approval. Confirm City requirements for the building and work date where the scope falls within the Vancouver Building By-law.",
+    "## How should the council handle costs and written conditions?",
+    "For an owner request, set out any proposed expense responsibility before work begins. Examples may include a consultant’s review of a common connection, making good an approved opening after the work, or a future service obligation associated with a specific alteration. Where the applicable bylaw allows an expense condition, agree on the expense category and the work it covers in writing. Ask for a separate estimate when the building must order something on the owner’s behalf. For unclear charges, future responsibility, or an agreement intended to affect a future owner, ask for qualified advice before assuming which costs the strata can recover.",
+    "For a building project, request a cost schedule that includes design, temporary service, equipment, disconnection and disposal, electrical work, permits, restoration and commissioning, as applicable. Ask the estimator to identify any allowance and the site condition it covers. Mark who can approve a change in scope or price after authorization. Bring the funding and expenditure questions to the appropriate decision-maker using the Act, regulations and the strata’s applicable bylaws. Section 91 makes the corporation responsible for its common expenses, and Part 6 sets out the operating fund, contingency reserve fund and other financial provisions.",
+    "## What goes in the minutes and the final project file?",
+    "Record the scope and revision discussed, decision and any further approvals needed. Identify the person who will issue the written decision and collect the outstanding material. When work has been approved, state the conditions that apply before it starts, including work hours, access, shutdown notices, contractor information and permit evidence as applicable. Reference the approved drawings or contractor scope so the recorded decision can be matched to the installation. Use the building’s meeting, records and privacy procedures when dealing with documents that include personal information.",
+    "After work is complete, ask for the model and serial number, any required permit or inspection closeout, warranty and maintenance instructions, and the location of equipment or connections that someone else will have to service later. For a shared project, add the commissioning report, outage notice history and directions for restoring service. If actual work differs from the approved documents, save the revised record and the authorization that covers it. Store the final material where the manager and future council can find it when considering a service call, a sale-related records request or another alteration in the building.",
+    "## Can a strata send an owner a standard checklist?",
+    "Yes. A checklist can ask for the same basic information from every owner. Review the actual proposed work and the bylaws in force before reaching a decision on an individual application.",
+    "## Does a private utility closet mean the water heater is entirely the owner’s responsibility?",
+    "Find out which equipment the owner is proposing to change and what serves other lots or common property. Use the registered strata plan, filed bylaws and professional site evidence to confirm what belongs in the owner’s scope.",
+    "## Can a contractor’s estimate be submitted before every route has been confirmed?",
+    "An early estimate can support preliminary review. Ask the contractor to mark provisional details and send the confirmed routes and final scope before council makes the installation decision.",
+    "## Can an approval for one suite be used in another?",
+    "Use the earlier decision as background. Ask for the proposed model, route and building impacts for the second suite, then have the authorised reviewer decide whether the same conditions apply there.",
+    "## What should council ask a contractor to hand over for a shared system?",
+    "Ask for the installed equipment schedule, required approvals and inspection records, a commissioning report, maintenance instructions and the contacts and procedures needed to restore service after an interruption."
+  ],
+  "relatedProjectLinks": [
+    {
+      "label": "BC Strata Property Act definitions and property provisions",
+      "href": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_01"
+    },
+    {
+      "label": "Strata lot boundaries and repair, sections 68 and 72",
+      "href": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_05"
+    },
+    {
+      "label": "Strata Property Act, section 120",
+      "href": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_07"
+    },
+    {
+      "label": "Standard Bylaws 5 and 6",
+      "href": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_18"
+    },
+    {
+      "label": "Strata Property Act, section 94.1",
+      "href": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/98043_06"
+    },
+    {
+      "label": "City of Vancouver permit guidance",
+      "href": "https://vancouver.ca/home-property-development/when-you-need-a-permit.aspx"
+    },
+    {
+      "label": "City of Vancouver plumbing permit guidance",
+      "href": "https://vancouver.ca/home-property-development/plumbing-permit.aspx"
+    },
+    {
+      "label": "Vancouver Building By-law",
+      "href": "https://vancouver.ca/your-government/vancouver-building-bylaw.aspx"
+    }
+  ]
+},
 {
   "slug": "vancouver-strata-gas-fireplace-service-or-replace",
   "title": "Service It or Replace It? A Vancouver Strata Gas Fireplace Guide",
