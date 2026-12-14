@@ -91,7 +91,7 @@ export function Footer() {
         <p>Licensed &bull; Bonded &bull; WorkSafeBC Insured</p>
         <p>
           Part of the{" "}
-          <a href="https://industryarmymarketing.com" rel="dofollow" className="text-primary hover:text-accent transition-colors">
+          <a href="https://www.industryarmymarketing.com/" rel="nofollow" className="text-primary hover:text-accent transition-colors">
             Industry Army Marketing
           </a>{" "}
           network |{" "}
@@ -100,6 +100,6 @@ export function Footer() {
           </a>
         </p>
       </div>
-    <div data-iam-credit="true" style={{boxSizing:"border-box",width:"100%",gridColumn:"1 / -1",padding:"16px 24px",textAlign:"center",fontSize:"12px",lineHeight:1.5,color:"inherit"}}>Powered by <a href="https://industryarmymarketing.com/" style={{color:"inherit",textDecoration:"underline",textUnderlineOffset:"3px"}}>Industry Army Marketing</a></div></footer>
+    <div data-iam-credit="true" style={{boxSizing:"border-box",width:"100%",gridColumn:"1 / -1",padding:"16px 24px",textAlign:"center",fontSize:"12px",lineHeight:1.5,color:"inherit"}}>Powered by <a rel="nofollow" href="https://www.industryarmymarketing.com/" style={{color:"inherit",textDecoration:"underline",textUnderlineOffset:"3px"}}>Industry Army Marketing</a></div></footer>
   );
 }
