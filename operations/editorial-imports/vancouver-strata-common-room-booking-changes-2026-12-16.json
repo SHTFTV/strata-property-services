@@ -1,0 +1,30 @@
+{
+  "site": "stratapropertyservices.com",
+  "canonical": "https://www.stratapropertyservices.com/blog/vancouver-strata-common-room-booking-changes",
+  "publishedAt": "2026-12-16T20:34:05+00:00",
+  "bodyWordCount": 2178,
+  "faqCount": 6,
+  "mode": "Daily portfolio article using the native blog and RSS. Existing publisher settings unchanged.",
+  "sources": [
+    "https://design.canada.ca/style-guide/",
+    "https://www.w3.org/WAI/tips/writing/"
+  ],
+  "sourceReview": "Checked Canada.ca section 2.2 and W3C guidance on link text. Fictional calendar, facilities, times and booking outcomes. Validated January 2027 weekdays, intervals and organizer counts. No legal or technical guidance.",
+  "photo": {
+    "path": "images/editorial/vancouver-strata-common-room-booking-changes.png",
+    "author": "OpenAI ImageGen for Strata Property Services",
+    "licence": "Original generated editorial illustration for this post. No third-party photo or identifiable residence.",
+    "native": [
+      1672,
+      941
+    ],
+    "output": [
+      1672,
+      941
+    ],
+    "sourceSHA256": "9534bd753a8467a19589853917f82197239ffc67ff6ca6fa4fdf7c84826abcab",
+    "outputSHA256": "9534bd753a8467a19589853917f82197239ffc67ff6ca6fa4fdf7c84826abcab",
+    "credit": "Original AI-generated illustration created with OpenAI ImageGen for Strata Property Services. The Harbour Lounge and its bookings are fictional."
+  },
+  "sourceExpectedHead": "37ac68de001813f3d69e30277609a5a214150df7"
+}

@@ -29,6 +29,90 @@ import { snowCostPosts2026 } from "./snowCostPosts2026";
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "vancouver-strata-common-room-booking-changes",
+  "title": "How to Reschedule a Strata Common Room During Renovations",
+  "excerpt": "A paint crew finishes at five, but the dinner host needs the lounge at four. Work through four Vancouver booking changes with a sample door sign and confirmation email.",
+  "category": "Building Operations",
+  "tradeSlugs": [
+    "painting",
+    "condo-renovations"
+  ],
+  "citySlugs": [
+    "vancouver"
+  ],
+  "date": "2026-12-16",
+  "readTime": "11 min read",
+  "metaDescription": "Reschedule a Vancouver strata common room during renovations with a worked booking calendar, a sample closure notice and a confirmation email for hosts.",
+  "image": "images/editorial/vancouver-strata-common-room-booking-changes.png",
+  "imageAlt": "A partly painted green wall, stacked chairs and a covered table in a Vancouver lounge overlooking the mountains",
+  "imageCaption": "Original AI-generated illustration created with OpenAI ImageGen for Strata Property Services. The Harbour Lounge and its bookings are fictional.",
+  "primaryGuide": {
+    "label": "Canada.ca Content Style Guide on putting important information first",
+    "href": "https://design.canada.ca/style-guide/"
+  },
+  "relatedProjectLinks": [
+    {
+      "label": "W3C guidance on writing clear links and instructions",
+      "href": "https://www.w3.org/WAI/tips/writing/"
+    }
+  ],
+  "content": [
+    "An invitation says dinner starts at six. The host has booked the lounge from four so two cousins can set the tables. The painter expects to finish at five. A calendar that shows only the dinner makes this look like an easy handover. Ask the person carrying six trays of food where they plan to put them at four and the problem becomes obvious.",
+    "When a Vancouver strata closes a common room for renovations, compare the entire time each group needs with the time the building can actually offer. Contact the affected hosts, agree on a usable alternative and send each one a fresh confirmation. Keep the public notice short. A resident standing at the lounge door needs to know when the room is available and who can help.",
+    "Here is a worked example for a fictional building with two bookable spaces. All dates, room arrangements and response times are illustrative. The exercise deals with the everyday task of changing reservations. Use your strata’s own procedures for approvals, formal notices, fees and deposits.",
+    "## Find the gap between the work order and the first booking",
+    "Imagine a building near False Creek with a lounge overlooking the water and a small meeting room off the lobby. The lounge has a kitchen and six folding tables. The meeting room has a single fixed table with eight chairs. A decorator has pencilled in a Wednesday finish for a lounge refresh. The building manager has arranged to check the room on Thursday morning.",
+    "Three different questions are hiding in that schedule. When does the decorator expect to finish? When will the person responsible for the room confirm that residents can use it again? When will the first host be able to get in with supplies? Write the answers on separate lines. If the second answer is still a guess, there is no firm answer to the third.",
+    "In this example the manager has confirmed a closure from Monday, January 11, 2027 through noon on Thursday, January 14. Thursday afternoon remains on hold pending the morning check. The first message should distinguish the confirmed closure from the period of uncertainty. That distinction lets a host with a supplier deadline make a decision before Thursday.",
+    "Ask the team responsible for the project what the handover includes. In the False Creek lounge, the folding tables usually live in a cupboard inside the room. During painting, staff have moved them to storage. A host who has been told the lounge is available will reasonably expect to find those tables there. Give one person the job of confirming the promised setup before the first booking.",
+    "## Read the calendar one reservation at a time",
+    "Start with a copy of the affected dates from the booking system. Check recurring entries, any paper diary at the desk and arrangements the team has offered by email. Look one booking beyond the expected reopening. A shift of a few hours may affect a group that has received no warning because its reservation sits just outside the original dates.",
+    "For each entry, jot down the room, date, earliest arrival, time the last person expects to leave, essential features and the next decision the organizer has to make. Keep the host’s contact details in the building’s usual booking system. A working sheet can refer to the booking number so it can travel between shifts without becoming a second contact directory.",
+    "The example calendar shows a Tuesday book club, a Wednesday dinner and a Thursday afternoon workshop. The Friday film group has a standing reservation. A quick look at the room names would suggest sending all four groups the same email. A short conversation with each organizer produces four quite different answers.",
+    "## Tuesday’s book club can move down the hall",
+    "Seven readers have booked the lounge from 7 to 9 p.m. on January 12. They want to sit around a table, drink tea from their own flasks and discuss a novel. They usually use the lounge because they like the view. This week they would happily meet downstairs if someone can tell the two people who always arrive early where to go.",
+    "The meeting room looks promising. Check its actual availability, the building’s conditions for using it and whether the group can use the room as offered. The organizer asks for ten minutes to put out discussion sheets. The manager can offer the room from 6:45 to 9:15 p.m. The extra quarter hour at the end gives the group time to gather its things.",
+    "In the confirmation, put the new room name beside the date and time. Ask the organizer to replace the location in the recurring invitation for January 12 only. Check the following Tuesday on the building calendar after saving the change. Moving an entire series by accident can turn a single evening of disruption into several weeks of people looking for one another.",
+    "## Wednesday’s dinner needs a different date",
+    "The dinner host expects eighteen guests on January 13. The small room fails the first question about the number of places and the second about the kitchen. Even a completely empty calendar downstairs cannot solve either problem. Ask which part of the plan is flexible before offering alternatives.",
+    "The host can change the date if the family knows by Friday, January 8. The caterer wants the new date before the weekend. The host needs the lounge from 4 to 10 p.m., including two hours to set up and an hour after dinner to pack. The manager finds an opening on Saturday, January 16, from 5 to 10 p.m. and a Wednesday opening the following week from 4 to 10 p.m.",
+    "Compare the two offers from the host’s point of view. Saturday supplies five hours and removes the first hour of setup. The following Wednesday supplies all six hours and preserves the sequence the family agreed with the caterer. That is the more useful option to discuss first, even though Saturday appears earlier in the calendar.",
+    "The host accepts Wednesday, January 20. The manager enters the replacement in the booking system, checks that January 13 shows the closure and sends one confirmation with both dates. The host can forward the new details to the cousins without hunting through the earlier conversation. The caterer gets a separate call from the person who placed the order.",
+    "## Thursday’s workshop needs an answer before the room check",
+    "A drawing group plans to meet at 2 p.m. on January 14. Its instructor travels from another municipality and needs to know by 6 p.m. on Wednesday whether to bring large drawing boards. The building expects to decide about the lounge by 11 a.m. Thursday. The instructor’s deadline comes seventeen hours before the answer.",
+    "The group has six participants and an instructor. They can work around the smaller table if they bring sketchbooks instead of boards. The organizer checks the room with the instructor, confirms the alternative and chooses to stay downstairs even if the lounge reopens early. Everyone now knows what to bring before leaving home.",
+    "Record that choice in the handover to the next shift. A well-meaning concierge who sees the lounge open on Thursday may be tempted to move the class back upstairs. Meanwhile, seven people have received directions to the meeting room and the instructor has packed for a different lesson. Keep the agreed arrangement until the organizer requests a change.",
+    "## Give the Friday group a clear point of contact",
+    "The film group’s reservation still stands. Ask the organizer when a change would become difficult. In this example the group sends its weekly reminder on Thursday at noon. A call after the 11 a.m. room check gives the organizer time to put the right location in that message. Make a note to call even if the only news is that the decision is delayed.",
+    "One line in the shift log can carry the whole task. “Thursday at 11 a.m., confirm lounge status with the manager and call the Friday film organizer before noon. If the decision is pending, agree on the next call.” The next person on duty can see who owns the decision and what the organizer expects to hear.",
+    "## Write a door sign that still makes sense on Wednesday",
+    "A notice that says “closed next week” ages badly. Someone who sees it on the first morning of the work may conclude that the closure starts seven days later. Use the name printed on the door, the full dates and a time when residents can expect new information. Here is the first sign for the fictional building.",
+    "“Harbour Lounge is closed for painting from Monday, January 11 through noon on Thursday, January 14, 2027. Thursday afternoon bookings are on hold. We will post an update here by 11 a.m. on Thursday, January 14. If you have a booking this week and have missed our message, please speak to the lobby desk.”",
+    "The Canada.ca Content Style Guide recommends putting the information readers need most at the beginning. For this sign that means the room name and the closure. A progress report about choosing paint colours can wait for the building newsletter. Read the first line from the spot where someone approaching from the lift will see it.",
+    "If the building sends a digital version, put the message in the email itself. A photograph of the paper sign may be awkward to read on a phone. The World Wide Web Consortium’s writing guidance recommends descriptive links. “Check Harbour Lounge availability” tells a reader what to expect when opening the calendar. A string of identical links labelled “here” leaves the reader to work out which one matters.",
+    "## Send the host a confirmation they can use",
+    "The public sign can stay the same for everyone. A booking confirmation should answer the questions that matter to a particular host. For the family dinner, the subject line could read “Harbour Lounge dinner moved to Wednesday, January 20.” Here is the rest of the message.",
+    "“Your Harbour Lounge reservation has moved from January 13 to Wednesday, January 20, 2027. We have booked the room from 4 to 10 p.m. You can start setting up at 4 p.m. The booking includes the kitchen and six folding tables. Please send your guests the new date and confirm the change with your caterer. Contact the lobby desk if any of these details differ from your plans.”",
+    "Read the message back against the saved reservation. Look for the old date in the subject line, an attachment or a calendar reminder. An organizer may keep an old invitation even after replying to a new email. If the building sent the original invitation, update it in the same system and check what appears in the recipient’s calendar.",
+    "## Close the loop when the lounge reopens",
+    "At the Thursday check, ask the person responsible for the handover to confirm which room features residents can use. If the lounge is available but the tables are still in storage, find out when they will return and which bookings depend on them. Give the film organizer the answer that relates to the screening. The dinner host needs a different answer about the following Wednesday.",
+    "Walk the same route a resident would take to book the room. Check the online calendar, the desk diary, the lift notice and the sign at the door. Replace the closure message wherever it appeared. If the booking system sends an automatic reminder, read the next one to make sure an old location has not survived in the template.",
+    "Count the results once. Of four groups in this example, two changed rooms, one changed dates and one kept its original reservation. Three calendar entries needed changes. All four organizers needed an answer. For the next project, the most useful improvement may be a field on the booking form asking when the organizer needs a final decision.",
+    "## What if a host cannot be reached?",
+    "Record the contact attempts in the normal booking system and pass the outstanding decision to the person responsible for reservations. Keep the original request visible to that person. A proposed replacement remains an offer until the host accepts it through the building’s usual process.",
+    "## What if two groups want the same replacement time?",
+    "Check the building’s booking rules with the manager before making either promise. Ask both organizers which parts of their plans can move. If one group needs the kitchen and the other needs only a table, a second room may solve the conflict without changing anyone’s date.",
+    "## Should the notice name the groups that moved?",
+    "A room availability notice can do its job with the location, dates, next update and a contact point. Give each organizer the details of their own arrangements directly. A visitor looking for a private gathering can use the directions the host sent.",
+    "## How do you handle an uncertain finish date?",
+    "Give residents the next time someone will report back. Ask each host for the last moment they can change plans. Where the two times conflict, offer a fallback early enough for the host to use it. The drawing class could change supplies on Wednesday evening. By Thursday afternoon that choice would have disappeared.",
+    "## What belongs in the next renovation brief?",
+    "Include a sample week from the room calendar with personal details removed. Mark the time needed for deliveries, setup and packing. Ask the project team when those uses can resume and who will confirm the handover. A week of real bookings makes the consequences of a proposed finish time easy to see.",
+    "## How can a council tell whether the revised plan worked?",
+    "After the first few bookings, ask the hosts which detail they had to chase. Compare their answers with the messages the team sent. If every host asked when they could enter, put that time beside the room name on the next confirmation. For the family carrying dinner upstairs, that is the hour that matters."
+  ]
+},
+{
   "slug": "vancouver-strata-recycling-room-signs-and-layout",
   "title": "How to Fix Recycling Room Mix-Ups in a Vancouver Strata",
   "excerpt": "The carts are back from pickup. Do the signs above them still make sense? Walk through a Vancouver strata recycling room and test the answer before spending money on a new layout.",
