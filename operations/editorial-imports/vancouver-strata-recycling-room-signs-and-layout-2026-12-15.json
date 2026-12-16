@@ -1,0 +1,31 @@
+{
+  "site": "stratapropertyservices.com",
+  "canonical": "https://www.stratapropertyservices.com/blog/vancouver-strata-recycling-room-signs-and-layout",
+  "publishedAt": "2026-12-16T00:19:05+00:00",
+  "bodyWordCount": 2164,
+  "faqCount": 6,
+  "mode": "Owner-requested manual native blog article. Existing publisher and release settings unchanged.",
+  "sources": [
+    "https://recyclebc.ca/where-can-i-recycle/home-collection/vancouver/apartments-condos/",
+    "https://vancouver.ca/home-property-development/information-for-building-managers.aspx",
+    "https://vancouver.ca/home-property-development/additional-resources-signage-and-posters.aspx"
+  ],
+  "sourceReview": "Checked Vancouver collection contacts, provider-dependent services, cart colours, decal placement and signage. The 60-suite building and trial counts are hypothetical.",
+  "photo": {
+    "path": "images/editorial/vancouver-strata-recycling-room-signs-and-layout.jpg",
+    "author": "OpenAI ImageGen for Strata Property Services",
+    "licence": "Original generated editorial illustration commissioned for this article. No third-party photograph or official poster reproduced.",
+    "native": [
+      1672,
+      941
+    ],
+    "output": [
+      1672,
+      941
+    ],
+    "sourceSHA256": "d3bdf3ea7aab2799779203b53bda54fb9a6efd04862cc1be15026bf984ed493b",
+    "outputSHA256": "20d6c870475ec88d32a293152922a2a9149d89105ce8d2253d6befab98458a9d",
+    "credit": "Original AI-generated editorial illustration created with OpenAI ImageGen for Strata Property Services. In this fictional room the wall symbols mark the stations, but the carts lack front labels. If two carts trade places, how would you tell?"
+  },
+  "sourceExpectedHead": "b8db0b505d50d81611bcae46fb63ac24821ab65f"
+}

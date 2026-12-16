@@ -29,6 +29,96 @@ import { snowCostPosts2026 } from "./snowCostPosts2026";
 
 export const blogPosts: BlogPost[] = [
 {
+  "slug": "vancouver-strata-recycling-room-signs-and-layout",
+  "title": "How to Fix Recycling Room Mix-Ups in a Vancouver Strata",
+  "excerpt": "The carts are back from pickup. Do the signs above them still make sense? Walk through a Vancouver strata recycling room and test the answer before spending money on a new layout.",
+  "category": "Building Operations",
+  "tradeSlugs": [
+    "condo-renovations"
+  ],
+  "citySlugs": [
+    "vancouver"
+  ],
+  "date": "2026-12-15",
+  "readTime": "11 min read",
+  "metaDescription": "Check your Vancouver strata’s recycling room signs, cart positions and pickup routine before ordering new bins. Try a two-week check with a worked example.",
+  "image": "images/editorial/vancouver-strata-recycling-room-signs-and-layout.jpg",
+  "imageAlt": "Blue, yellow and grey carts beneath container, paper and glass symbols, with no labels on the cart fronts",
+  "imageCaption": "Original AI-generated editorial illustration created with OpenAI ImageGen for Strata Property Services. In this fictional room the wall symbols mark the stations, but the carts lack front labels. If two carts trade places, how would you tell?",
+  "primaryGuide": {
+    "label": "Recycle BC collection contacts for Vancouver apartments and condos",
+    "href": "https://recyclebc.ca/where-can-i-recycle/home-collection/vancouver/apartments-condos/"
+  },
+  "relatedProjectLinks": [
+    {
+      "label": "City of Vancouver guidance on bins, signs and resident communication",
+      "href": "https://vancouver.ca/home-property-development/information-for-building-managers.aspx"
+    },
+    {
+      "label": "City of Vancouver recycling posters and bin decals",
+      "href": "https://vancouver.ca/home-property-development/additional-resources-signage-and-posters.aspx"
+    }
+  ],
+  "content": [
+    "Take a clean jam jar to the recycling room after collection day. Stop at the doorway. Which cart would you walk towards? Now read the sticker on the front of that cart. If the wall points to glass and the cart says paper, you have just found a problem that a reminder email cannot solve.",
+    "For a Vancouver strata, the quickest useful check is to match three things at every station. Confirm what the collector takes at this address, what the cart itself says and what a person sees as they approach it. Repeat the walk after the carts come back. One misplaced cart can make two perfectly good signs give the wrong instructions.",
+    "The same walk can help a council decide whether to order better labels, change a return routine or ask about more collection capacity. Those decisions have different costs and involve different people. Here is how to tell them apart.",
+    "## Find out who empties each cart",
+    "Start with the person who handles collection questions for the building. Ask for the most recent collection instructions and the service contact for each material. A contractor's name on a garbage invoice tells you who sent that invoice. It leaves open the question of who supplied the carts for paper, glass and containers.",
+    "Recycle BC's Vancouver apartments and condos page lists collection contacts by service area for buildings in its program. Use the page to check the appropriate contact, then confirm the building's arrangement. If the property has a separate service agreement, use the instructions that apply to that account. A poster brought over from another property can look familiar and still point to a service your building lacks.",
+    "Ask the provider for the exact name it uses for each group of materials, a current list of accepted examples, the scheduled collection days and the procedure for reporting a missed pickup. Ask who supplies replacement stickers. Find out where the crew leaves the carts and who normally takes them the rest of the way. In a building with two towers, ask those questions for both rooms.",
+    "Keep a dated copy of the answers with the building's operating notes. Give each collection point a name people will recognise, such as “P1 room by the east lift.” If staff call it Room B and the notice calls it the main recycling area, a resident reporting a full bin has to solve a second puzzle before anyone can help.",
+    "## Draw the room as someone enters it",
+    "Stand at the entrance most residents use. On plain paper, sketch the doorway, the carts in the order you see them and anything that hides the front of a cart. A rough drawing with arrows is enough. Add a second row underneath showing the words on the wall in the same order. Put a circle around every disagreement.",
+    "Take a second look from a little farther back. A sign directly above a cart can seem to belong to its neighbour when viewed at an angle. An open lid may hide the only useful example. A person approaching from the parkade might see clear labels while someone coming from the elevator sees the backs of three carts. Draw the second approach if it changes the picture.",
+    "With permission, ask someone less familiar with the room to point out where they would take a newspaper and an empty glass jar. Use examples the collector has confirmed for the property. There is no need to put anything in a bin. Ask what they read first and what made them hesitate. Give them time to make the choice before offering a clue.",
+    "A useful note from that exercise might read, “From the elevator, the word glass is visible above both end carts. The sticker that identifies the glass cart faces the wall.” That gives the caretaker something specific to check. “People don't read the signs” gives the council very little to work with.",
+    "## Follow the carts through one collection",
+    "Imagine a 60-suite Vancouver building with paper and container carts side by side. In this example, the contractor brings both carts back to a collection point outside the room. A caretaker returns them to their usual places. On days off, a relief worker takes over. Both workers know the room, but only one knows which wall panel belongs with which return position.",
+    "Before pickup, the room looks exactly like the sketch. An hour after pickup, the paper cart sits under the container sign. Its own sticker faces the wall. A resident looking in from the doorway can see the blue panel above the cart and little else. Sending every household a new sorting guide would leave that sequence intact.",
+    "Try a small change with the staff responsible for the return. Put a simple reference picture or sketch in their existing handover notes. Show the view from the entrance, the correct order and which way the labels face. Ask whoever finishes the return to compare the fronts of the carts with the signs before leaving. Include the procedure for a missing cart so nobody has to improvise a replacement.",
+    "If the collector exchanges carts, a permanent number assigned to one particular bin may be a poor guide. Identify the position by the material it takes. If the collector returns the same carts every time, an existing cart number can help the manager ask about a damaged lid or an unreadable label. Check with the supplier before attaching anything to its equipment.",
+    "## Make the choice clear at the point of use",
+    "The City of Vancouver recommends consistent colours for waste and recycling signs. Its examples include blue for containers, yellow for paper and grey for glass. Use the City's resources alongside the provider's current instructions. If the building has older equipment in a different colour, ask the supplier how it wants those carts labelled before ordering a matching set of wall panels.",
+    "Give the largest type to the material name. Add a picture or a short list of familiar examples that the collector accepts. Repeat the key word where a person can see it while standing beside the cart. The City's signage and posters page includes information about decals for the tops and fronts of bins. Check which versions are available for the collection your building receives.",
+    "Colour helps someone scan the room, but a visitor needs a way to identify the right cart without distinguishing two shades under fluorescent lights. Try reading the labels from a seated position and from both sides of the entrance. Invite people who use the room in different ways to describe any awkward reach, glare or obstructed view. Pass issues involving access or physical changes to the building manager for a proper assessment.",
+    "A useful test for a crowded poster is to cover its bottom half with a sheet of paper. Can someone still identify the material and recognise one common item? If the answer is no, move the most useful information up. Keep the provider's full guide available for unusual items. The short label and the detailed guide have different jobs.",
+    "## Separate a full cart from a missed collection",
+    "Suppose the paper cart fills on Sunday evening. The question at the next council meeting will probably be whether the building needs a second one. Before requesting a quote, compare what staff saw just after the previous pickup with what they saw on Sunday. A cart already full at the start of the interval points to a different question about the service.",
+    "Ask staff to record what they can see during ordinary rounds. Use simple descriptions such as “space visible,” “appears full” or “unable to tell.” Leave closed carts and their contents alone. Include the day, approximate time and location. A report that the east room's paper cart appeared full on Sunday at six is much more useful than a tally of complaints from the whole property.",
+    "Check the service record against the scheduled date. If pickup was missed, follow the provider's reporting process and record the result. If pickup occurred and the same cart regularly fills well before the next one, ask the provider about available options. A holiday, a group of move-ins or a large delivery can distort a single week. Keep those observations alongside the dates.",
+    "Now compare two rooms serving the same building. If one appears full and the other routinely has room, find out which one residents actually know about and are permitted to use. The second room might belong to a different part of the property. Confirm that before suggesting it as an alternative in a building-wide notice.",
+    "## Run a two-week check the council can interpret",
+    "Choose one question for a short trial. In the 60-suite example, the question is whether the carts match their wall signs after return. The caretaker can check that during regular rounds. There is no reason to watch residents, photograph personal possessions or try to work out which suite a package came from.",
+    "For the first week, record the condition of each station as it is found, then have staff resolve any conflicting directions promptly. For the second week, add the return sketch to the handover and repeat the observations at comparable times. Use the same definition of a mismatch throughout. Count a cart under the wrong sign once for that visit. Keep a separate note for a damaged or unreadable sticker.",
+    "Here is a worked example. Four stations checked after each of two collections provide eight observations per week. Staff find three mismatches in the first eight observations and one in the next eight. Report those counts with the dates and the change staff tried. If a collection was cancelled, say how many checks were actually possible. A missing observation cannot be counted as a successful return.",
+    "The example tells you how often the signs and carts agreed at the times someone looked. It cannot tell you how much material was recycled, whether the load was accepted or how many residents made a different choice. Ask the provider what feedback it can give on collected material if that is the question council needs answered.",
+    "If the room has only one weekly pickup, two weeks give you just two return events. Keep the check going until staff have seen the usual arrangements, including relief coverage. A useful observation on the one day the routine changes can be more informative than several identical reports from quiet days.",
+    "## Write a resident notice that survives the next pickup",
+    "Use the first sentence for the change a resident will encounter. Name the room, describe the label to look for and give a way to report a problem. A short notice can point to the complete sorting guide without trying to reproduce the entire guide on an elevator screen.",
+    "For the example building, a notice could read, “The P1 recycling room by the east lift now has matching signs on the wall and cart fronts. Look for the material name on the cart. If a sign points to a different material, please take the item back with you and tell the building office which signs disagree. The current sorting guide is on the resident noticeboard beside the mailboxes.”",
+    "Adapt the location, reporting channel and guide reference to the building before sending it. Check that someone actually handles those reports. If the building uses translated notices, give the reviewer the provider's examples and a copy of the finished layout. A translated heading that wraps beneath a neighbouring picture can create the very ambiguity the notice is supposed to remove.",
+    "Add the same short directions to the move-in information. Walk the route once with the person who gives new residents their keys. An orientation that starts at the main entrance may miss the turn a resident makes from the parkade with a load of cardboard.",
+    "## Decide when to spend money on the room",
+    "A request for new signs should include the number of stations, the surfaces available for approved labels, the viewing direction and the terms the collector uses. Ask what the provider can supply first. A replacement front sticker may settle the only persistent conflict. If staff still have to turn every cart sideways to get it back into position, the room deserves a closer layout review.",
+    "For a service quote, give the provider the collection schedule, the observed fill pattern and any confirmed exceptions. Ask it to price the actual alternatives available at the address and explain what each one would change for building staff. More carts require somewhere to keep them. A different collection day may require someone to be available when the building normally has no coverage.",
+    "For a proposed physical change, ask the manager to arrange a site visit with the people who move the carts and an appropriate building professional. Bring the sketch and the observation notes. Have them consider the full trip between the room and the collection point, including turns, doors and shared areas. Avoid approving a cabinet, screen or fixed divider from a drawing of the back wall alone.",
+    "Finish the trial with a short handover. Record where the current guide lives, who checks the room after pickup and when council will review the outstanding issue. In the example, the next useful check is the first return by a relief worker. If that person can place every cart correctly using the sketch, the building has a routine someone else can repeat.",
+    "## Who supplies recycling signs for Vancouver apartments and condos?",
+    "Start with the company that collects that material at the property. Recycle BC lists Vancouver collection contacts for participating buildings. The City also provides printable resources and information on bin decals. Confirm the material list and equipment before ordering.",
+    "## What if the wall sign and the cart label disagree?",
+    "Hold on to the item and report the location and the two different labels to the building contact. Staff can verify the collection arrangement and have the signs or cart position corrected. A guess based on colour may carry the problem into the next pickup.",
+    "## Should a strata add a flexible plastics sign?",
+    "Only display a collection sign for a service available at that location. Check with the provider first. If residents need to take a material elsewhere, separate those directions from the signs identifying the carts in the room.",
+    "## Is a QR code enough for sorting instructions?",
+    "Keep the material name and common examples readable without a phone. A QR code can lead to the detailed guide. Test the link from inside the room and make a printed version available where residents can find it.",
+    "## Can two towers share the same recycling room diagram?",
+    "They can share the same vocabulary when the services match. Draw a separate diagram if the entrance, order of carts or collection point differs. Name the tower and floor on each copy so relief staff can find the correct one.",
+    "## How can council tell whether better signs reduced contamination?",
+    "Correctly matched signs show that the room is giving consistent directions. Ask the collector whether it can compare material quality across similar pickups. Without that feedback, report the room checks and resident questions separately and leave the effect on contamination open."
+  ]
+},
+{
   "slug": "vancouver-strata-heat-pump-water-heater-review",
   "title": "Vancouver Strata Guide to Heat Pump Water Heater Requests",
   "excerpt": "Review a Vancouver heat pump water heater request at the right level, from a single suite approval to a shared hot water project.",
